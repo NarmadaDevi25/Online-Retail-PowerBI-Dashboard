@@ -13,3 +13,4 @@ End-to-end Power BI dashboard analyzing Online Retail sales trends, quantities, 
 - `Filters.txt` — Data filter conditions and revenue calculation
 - `dax_formulas.dax` — DAX calculated column and KPI measures
 - `.gitignore` — Excludes temporary Power BI backup/cache files
+![Uploading 1_monthly_sales.png…]()
