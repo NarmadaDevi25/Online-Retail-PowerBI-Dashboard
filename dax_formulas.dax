@@ -1,0 +1,7 @@
+Revenue = 'Online Retail'[Quantity] * 'Online Retail'[UnitPrice]
+
+Total Revenue = SUM('Online Retail'[Revenue])
+Total Orders = DISTINCTCOUNT('Online Retail'[InvoiceNo])
+Total Customers = DISTINCTCOUNT('Online Retail'[CustomerID])
+Total Quantity Sold = SUM('Online Retail'[Quantity])
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
