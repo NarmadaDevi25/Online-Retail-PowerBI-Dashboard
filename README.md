@@ -25,6 +25,7 @@ Before modeling and visualization, invalid and pre-2011 transactions are exclude
 ### Calculated Column
 ```dax
 Revenue = 'Online Retail'[Quantity] * 'Online Retail'[UnitPrice]
+
 Total Revenue = SUM('Online Retail'[Revenue])
 Total Orders = DISTINCTCOUNT('Online Retail'[InvoiceNo])
 Total Customers = DISTINCTCOUNT('Online Retail'[CustomerID])
@@ -43,5 +44,7 @@ Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
 
 ### 4. Global Demand by Country
 <img width="457" height="308" alt="4-2_global_demand" src="https://github.com/user-attachments/assets/32b446c0-bfc9-4161-880a-e2f1faf40cbc" />
+
+
 <img width="422" height="286" alt="4-1_global-demand" src="https://github.com/user-attachments/assets/9ad51f78-da04-41e7-8f3c-1541a7755348" />
 
